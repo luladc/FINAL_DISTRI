@@ -1,0 +1,58 @@
+
+.phpunit.cache
+node_modules
+publicbuild
+publichot
+publicstorage
+storage.key
+vendor
+
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+
+auth.json
+.fleet
+.idea
+.vscode
+.zed
+
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+.editorconfig.local
+.phpstorm.meta.php
+
+.DS_Store
+Thumbs.db
+# Visual Studio
+.vs/
+**/.vs/
+
+# Visual Studio Code
+.vscode/
+
+# Archivos temporales
+*.vsidx
+*.suo
+*.user
+*.cache
+# Laravel
+**/vendor/
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+
+# Visual Studio
+**/.vs/
+*.vsidx
+*.suo
+*.user
+
+# Temporales
+.DS_Store
+Thumbs.db

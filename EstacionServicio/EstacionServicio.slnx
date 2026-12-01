@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EstacionServicio/EstacionServicio.csproj" />
+  <Project Path="RUAT/RUAT.csproj" />
+</Solution>
